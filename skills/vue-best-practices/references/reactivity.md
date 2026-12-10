@@ -15,7 +15,7 @@ This reference covers the core reactivity decisions for local state, external da
 ## Task List
 
 - Declare reactive state correctly
-  - Always use `shallowRef()` instead of `ref()` for primitive values
+  - Use `ref()` for primitives; `shallowRef()` buys nothing there
   - Choose the correct reactive declaration method for objects/arrays/map/set
 - Follow best practices for `reactive`
   - Avoid destructuring from `reactive()` directly
@@ -31,18 +31,15 @@ This reference covers the core reactivity decisions for local state, external da
 
 ## Declare reactive state correctly
 
-### Always use `shallowRef()` instead of `ref()` for primitive values (string, number, boolean, null, etc.) for better performance.
+### `ref()` and `shallowRef()` are equivalent for primitives
 
-**Incorrect:**
-```ts
-import { ref } from 'vue'
-const count = ref(0)
-```
+Deep reactivity only applies to objects and collections — `ref(0)` never proxies the number — so `shallowRef(0)` is not faster, it is the same ref with a different flag. Use `ref()` for primitives and reserve `shallowRef()` for opaque objects replaced wholesale (see below).
 
-**Correct:**
 ```ts
-import { shallowRef } from 'vue'
-const count = shallowRef(0)
+import { ref, shallowRef } from 'vue'
+
+const count = ref(0)                        // primitives are never deep-wrapped
+const user = shallowRef({ name: 'Alice' })  // opaque object, replaced wholesale
 ```
 
 ### Choose the correct reactive declaration method for objects/arrays/map/set

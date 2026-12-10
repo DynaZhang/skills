@@ -45,6 +45,7 @@ This explicitly triggers the skill and ensures the AI follows the documented pat
 | Skill | When to use | Description |
 |-------|-------------|-------------|
 | **vue-best-practices** | Vue 3 + Composition API + TypeScript | Best practices, common gotchas, SSR guidance, performance |
+| **vue-composition-api-best-practices** | Composition API with TypeScript | Macro typing, `InjectionKey`, `defineModel` contracts, generic components |
 | **vue-options-api-best-practices** | Options API (`data()`, `methods`) | `this` context, lifecycle, TypeScript with Options API |
 | **vue-router-best-practices** | Vue Router 4 | Navigation guards, route params, route-component lifecycle |
 | **vue-pinia-best-practices** | Pinia for state management | Store setup, reactivity, state patterns |
@@ -72,7 +73,7 @@ create a todo app
 - More readable [code](https://github.com/vuejs-ai/skills/tree/dev/demo/todo-app/with-skills/App.vue)
 - [Components](https://github.com/vuejs-ai/skills/tree/dev/demo/todo-app/with-skills/components) split
 - Moved states into composables ([useTodos.ts](https://github.com/vuejs-ai/skills/tree/dev/demo/todo-app/with-skills/composables/useTodos.ts))
-- Use `shallowRef` for primitive reactive data (see [Reactivity](skills/vue-best-practices/references/reactivity.md) reference)
+- Minimal source state with `computed` for derivation (see [Reactivity](skills/vue-best-practices/references/reactivity.md) reference)
 
 ### create-adaptable-composable
 

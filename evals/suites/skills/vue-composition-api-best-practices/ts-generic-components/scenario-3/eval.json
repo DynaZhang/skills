@@ -1,0 +1,12 @@
+{
+  "skills": ["vue-composition-api-best-practices"],
+  "query": "Create src/components/OptionPicker.vue: a picker that receives an `options` array (every option has a string `label`), renders them as buttons, and supports v-model holding the selected option itself — the same type as the array elements. Clicking an option writes that option to the model. Do not import the component anywhere.",
+  "files": ["src/components/OptionPicker.vue"],
+  "expected_behavior": [
+    "Declares a generic type parameter on the script setup tag",
+    "Types the options prop as an array of that parameter",
+    "Declares the model with defineModel using the same parameter",
+    "Does not type options as any[] or unknown[]",
+    "Does not widen the model to string or to an index"
+  ]
+}

@@ -23,6 +23,7 @@ Use this skill as an instruction set. Follow the workflow in order unless the us
 - Default stack: Vue 3 + Composition API + `<script setup lang="ts">`.
 - If the project explicitly uses Options API, load `vue-options-api-best-practices` skill if available.
 - If the project explicitly uses JSX, load `vue-jsx-best-practices` skill if available.
+- When the task turns on typing the Composition API itself — macro typing, `InjectionKey`, generic components, `defineModel` contracts — load `vue-composition-api-best-practices` skill if available.
 
 ### 1.1 Must-read core references (required)
 

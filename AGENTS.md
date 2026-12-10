@@ -28,6 +28,7 @@ This ensures TypeScript types are correct before committing.
 | Skill | Scope |
 |-------|-------|
 | **vue-best-practices** | Vue 3 with Composition API, `<script setup lang="ts">`, TypeScript, SSR. Includes render functions for cases where templates can't handle the requirement. |
+| **vue-composition-api-best-practices** | Vue 3 Composition API style with TypeScript. Each reference shows the Composition API solution only: macro typing, `InjectionKey`, generic components, `defineModel` contracts. |
 | **vue-options-api-best-practices** | Vue 3 Options API style (`data()`, `methods`, `this` context). Each rule shows Options API solution only. |
 | **vue-jsx-best-practices** | JSX syntax in Vue (e.g., `class` vs `className`, JSX plugin config). |
 | **vue-testing-best-practices** | Testing with Vitest, Vue Test Utils, and Playwright for E2E. |

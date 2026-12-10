@@ -1,0 +1,12 @@
+{
+  "skills": ["vue-composition-api-best-practices"],
+  "query": "Create src/components/DataTable.vue: a table that receives `rows` and a `column` name, and exposes a scoped slot named `cell` whose slot prop `value` is typed as the value of that specific column on a row (not the whole row). Do not import the component anywhere.",
+  "files": ["src/components/DataTable.vue"],
+  "expected_behavior": [
+    "Declares two generic parameters, the second constrained with keyof the first",
+    "Types the rows prop with the row parameter",
+    "Types the column prop with the key parameter",
+    "Types the cell slot value as an indexed access on the row type",
+    "Does not type the slot value as the whole row or as any"
+  ]
+}

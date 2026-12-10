@@ -1,0 +1,12 @@
+{
+  "skills": ["vue-composition-api-best-practices"],
+  "query": "Create src/components/ItemList.vue: a reusable list that renders an array of any item type. It receives the items, emits `select` with the clicked item, and exposes a scoped slot named `item` so the caller renders each row. Pass the constraint that every item has a string `id`. Do not import the component anywhere.",
+  "files": ["src/components/ItemList.vue"],
+  "expected_behavior": [
+    "Declares a generic type parameter with the generic attribute on the script setup tag",
+    "Uses that parameter in defineProps for the items prop",
+    "Uses that parameter in defineEmits for the select payload",
+    "Types the item slot with defineSlots rather than any",
+    "Does not declare items as unknown[] or any[]"
+  ]
+}
